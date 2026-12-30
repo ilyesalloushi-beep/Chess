@@ -222,7 +222,7 @@ $('#new').onclick=()=>ask([['ابدأ من الأول',()=>{g.reset();done()}],[
 function loadPgn(t){g.reset();if(t)g.load_pgn(t)}
 function note(text){ask([[text,()=>{}]])}
 // حط هنا بيانات مشروعك من Firebase
-const CFG={apiKey:'',databaseURL:'',projectId:''};
+const CFG={apiKey:'AIzaSyDqXS-drmZnHKT_ThHS0kYkj-pTsY2fkKQ',databaseURL:'https://chess--online-with-your-friend-default-rtdb.europe-west1.firebasedatabase.app',projectId:chess--online-with-your-friend''};
 async function find(){
   if(!CFG.databaseURL)return note('لسه ما ضفتش بيانات Firebase');
   try{
