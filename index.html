@@ -231,6 +231,7 @@ async function find(){
     let found=null;
     const res=await wait.transaction(cur=>{found=cur;return cur?null:mine},undefined,false);
     if(!res.committed)throw 0;
+    
     const code=found||mine,color=found?'b':'w',ref=db.ref('rooms/'+code);
     bot=false;sel=null;targets=[];loadPgn('');
     const me=net={code,color,waiting:!found,wait,ref:{set:v=>ref.update(v)}};
